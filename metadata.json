@@ -1,0 +1,6 @@
+{
+  "name": "Lubricentro Aranda",
+  "description": "Prototipo interactivo de baja fidelidad enfocado en aumentar la confianza del cliente mediante perfil de vehículo, módulo de transparencia, sistema de puntos QR y notificaciones push.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
